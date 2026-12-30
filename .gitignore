@@ -1,0 +1,15 @@
+# Dependencies
+**/node_modules/
+
+# Logs & runtime files
+**/.server.pid
+**/.server.log
+**/.server.err.log
+**/*.log
+
+# TypeScript cache
+**/*.tsbuildinfo
+
+# OS files
+.DS_Store
+Thumbs.db
